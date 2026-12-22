@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FarmAssist — TaimakoAgri AI</title>
+  <meta name="description" content="FarmAssist: submit a maize or tomato photo or question and receive preliminary crop guidance in Hausa or English. No account needed.">
+  <meta name="theme-color" content="#173E32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/farmassist.css">
+</head>
+<body data-page="farmassist">
+  <header data-component="site-header"></header>
+
+  <main id="main" class="fa-page">
+    <div class="fa-wrap">
+      <!-- The FarmAssist guest journey is rendered here by assets/js/farmassist.js -->
+      <div id="fa-app" aria-live="off"></div>
+
+      <noscript>
+        <div class="notice notice--caution fa-noscript">
+          <div><strong class="notice__title">FarmAssist needs JavaScript</strong>
+          <p>Please turn on JavaScript in your browser to submit a crop enquiry. You can still read <a href="how-it-works.html">how FarmAssist works</a>.</p></div>
+        </div>
+      </noscript>
+    </div>
+  </main>
+
+  <footer data-component="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/farmassist.js"></script>
+</body>
+</html>

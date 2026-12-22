@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaimakoAgri AI — Your Farm. Your Language. Smarter Support.</title>
+  <meta name="description" content="TaimakoAgri AI connects smallholder farmers to accessible agricultural knowledge and preliminary crop guidance in Hausa and English.">
+  <meta name="theme-color" content="#173E32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <header data-component="site-header"></header>
+
+  <main id="main">
+    <!-- HeroSection -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div>
+          <span class="badge badge--gold hero__eyebrow" data-i18n="home.eyebrow">FarmAssist · First release</span>
+          <h1 id="hero-title"><span data-i18n="home.title1">Smarter Farming Starts With the</span> <span class="underline" data-i18n="home.title2">Right Support.</span></h1>
+          <p class="hero__lead" data-i18n="home.lead">TaimakoAgri AI connects farmers to accessible agricultural knowledge and preliminary crop guidance in Hausa and English.</p>
+          <div class="cluster hero__actions">
+            <a class="btn btn--primary btn--lg" href="farmassist.html"><span data-icon="sprout"></span><span data-i18n="cta.getSupport">Get Crop Support</span></a>
+            <a class="btn btn--secondary btn--lg" href="how-it-works.html"><span data-icon="info"></span><span data-i18n="cta.howItWorks">How It Works</span></a>
+          </div>
+          <ul class="hero__trust">
+            <li><span data-icon="guest"></span><span data-i18n="home.trust.guest">No account needed</span></li>
+            <li><span data-icon="globe"></span><span data-i18n="home.trust.lang">Hausa and English</span></li>
+            <li><span data-icon="sprout"></span><span data-i18n="home.trust.crops">Maize and tomato</span></li>
+          </ul>
+        </div>
+
+        <!-- Mobile preview: shows the real intended FarmAssist entry screen (UI/UX §2 "Mobile preview").
+             Swap point: a licensed photo of a Nigerian farmer can sit beside or behind this. -->
+        <div class="hero__media" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__screen">
+              <div class="phone__bar"><span data-logo></span><span class="phone__lang"><span>Hausa</span><span class="is-active">English</span></span></div>
+              <p class="phone__title" data-i18n="phone.question">How can we help your farm today?</p>
+              <div class="phone__grid">
+                <div class="phone__tile phone__tile--crop"><span data-crop-art="maize"></span><span data-i18n="crop.maize">Maize</span></div>
+                <div class="phone__tile phone__tile--crop"><span data-crop-art="tomato"></span><span data-i18n="crop.tomato">Tomato</span></div>
+                <div class="phone__tile phone__tile--method"><span data-icon="camera"></span><span data-i18n="method.photo.title">Upload a photo</span></div>
+                <div class="phone__tile phone__tile--method"><span data-icon="chat"></span><span data-i18n="method.text.title">Ask a question</span></div>
+              </div>
+              <div class="phone__note phone__note--leaf"><span data-icon="guest"></span><span data-i18n="notice.noAccount">No account needed to get started.</span></div>
+              <div class="phone__note phone__note--gold"><span data-icon="alert"></span><span data-i18n="notice.preliminary">Guidance is preliminary. Contact an agricultural expert when needed.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="hero__fields" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 60c180-40 360-40 540-10s360 30 540 0 270-30 360-20v60H0z"/><path fill="#F5F2E9" d="M0 78c240-24 480-24 720-6s480 18 720-4v22H0z"/></svg>
+    </section>
+
+    <!-- Platform modules (ModuleCard) -->
+    <section class="section" aria-labelledby="modules-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="modules-title" data-i18n="home.modules.title">What TaimakoAgri AI Offers</h2>
+          <p data-i18n="home.modules.sub">A growing platform with practical tools to support farmers across the farming cycle.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card module-card module-card--featured">
+            <div class="module-card__head"><span class="module-card__icon" data-icon="laptopLeaf"></span><span class="badge badge--gold" data-i18n="badge.firstRelease">MVP · First release</span></div>
+            <h3 data-i18n="module.farmassist.title">FarmAssist</h3>
+            <p data-i18n="module.farmassist.desc">AI-assisted crop support. Upload a photo or describe the problem and receive preliminary guidance in Hausa or English.</p>
+            <div class="module-card__footer"><a class="btn btn--primary" href="farmassist.html"><span data-i18n="module.open">Open FarmAssist</span><span data-icon="arrowRight"></span></a></div>
+          </article>
+          <article class="card module-card module-card--planned">
+            <div class="module-card__head"><span class="module-card__icon" data-icon="network"></span><span class="badge badge--muted" data-i18n="badge.comingLater">Coming later</span></div>
+            <h3 data-i18n="module.agroconnect.title">AgroConnect</h3>
+            <p data-i18n="module.agroconnect.desc">Connections to agricultural extension services, input suppliers and other support networks.</p>
+            <div class="module-card__footer"><span class="badge badge--outline" data-i18n="module.planned">Planned for a later phase</span></div>
+          </article>
+          <article class="card module-card module-card--planned">
+            <div class="module-card__head"><span class="module-card__icon" data-icon="coins"></span><span class="badge badge--muted" data-i18n="badge.comingLater">Coming later</span></div>
+            <h3 data-i18n="module.agrovalue.title">AgroValue</h3>
+            <p data-i18n="module.agrovalue.desc">Practical information on post-harvest handling, storage, processing and market opportunities.</p>
+            <div class="module-card__footer"><span class="badge badge--outline" data-i18n="module.planned">Planned for a later phase</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How FarmAssist works (HowItWorksStep) -->
+    <section class="section section--leaf" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="how-title" data-i18n="home.how.title">How FarmAssist Works</h2>
+          <p data-i18n="home.how.sub">Get crop support in four simple steps.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><div class="step__icon"><span data-crop-art="maize"></span><span class="step__num">1</span></div><h3 data-i18n="step1.title">Choose your crop</h3><p data-i18n="step1.desc">Select maize or tomato. More crops may come later.</p></li>
+          <li class="step"><div class="step__icon"><span data-icon="camera"></span><span class="step__num">2</span></div><h3 data-i18n="step2.title">Describe the issue</h3><p data-i18n="step2.desc">Upload a clear photo or type your question about your crop.</p></li>
+          <li class="step"><div class="step__icon"><span data-icon="sprout"></span><span class="step__num">3</span></div><h3 data-i18n="step3.title">Receive preliminary guidance</h3><p data-i18n="step3.desc">Easy-to-understand guidance in Hausa or English.</p></li>
+          <li class="step"><div class="step__icon"><span data-icon="expert"></span><span class="step__num">4</span></div><h3 data-i18n="step4.title">Get expert support when needed</h3><p data-i18n="step4.desc">If the issue is unclear or serious, we recommend an agricultural expert or extension officer.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Designed for farmers -->
+    <section class="section section--white" aria-labelledby="designed-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="designed-title" data-i18n="home.designed.title">Designed for Farmers</h2>
+          <p data-i18n="home.designed.sub">Simple, respectful and built around how farmers actually use their phones.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="feature"><span class="feature__icon" data-icon="guest"></span><div><h3 data-i18n="feature.guest.title">No account needed</h3><p data-i18n="feature.guest.desc">Start straight away as a guest. Sign-up is never required for crop support.</p></div></div>
+          <div class="feature"><span class="feature__icon" data-icon="globe"></span><div><h3 data-i18n="feature.lang.title">Hausa and English</h3><p data-i18n="feature.lang.desc">Choose your language at the start and change it at any time.</p></div></div>
+          <div class="feature"><span class="feature__icon" data-icon="phone"></span><div><h3 data-i18n="feature.mobile.title">Works on your phone</h3><p data-i18n="feature.mobile.desc">Lightweight pages designed for smartphones and slower connections.</p></div></div>
+          <div class="feature"><span class="feature__icon" data-icon="camera"></span><div><h3 data-i18n="feature.input.title">Photo or text</h3><p data-i18n="feature.input.desc">Show the problem with a photo, or describe it in your own words.</p></div></div>
+          <div class="feature"><span class="feature__icon" data-icon="book"></span><div><h3 data-i18n="feature.plain.title">Plain language</h3><p data-i18n="feature.plain.desc">Short instructions, clear icons and no unexplained technical terms.</p></div></div>
+          <div class="feature"><span class="feature__icon" data-icon="shield"></span><div><h3 data-i18n="feature.expert.title">Honest about limits</h3><p data-i18n="feature.expert.desc">Guidance is preliminary. When FarmAssist is unsure, it says so and points you to an expert.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final call to action -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band">
+          <h2 id="cta-title" data-i18n="home.cta.title">Ready to get support for your crop?</h2>
+          <p data-i18n="home.cta.desc">Start with maize or tomato. No account needed — just choose your language and describe what you see.</p>
+          <div class="cluster">
+            <a class="btn btn--gold btn--lg" href="farmassist.html"><span data-icon="sprout"></span><span data-i18n="cta.getSupport">Get Crop Support</span></a>
+            <a class="btn btn--outline-on-dark btn--lg" href="how-it-works.html"><span data-i18n="cta.howItWorks">How It Works</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-component="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/components.js"></script>
+</body>
+</html>

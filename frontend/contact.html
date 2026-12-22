@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — TaimakoAgri AI</title>
+  <meta name="description" content="Contact the TaimakoAgri AI project team.">
+  <meta name="theme-color" content="#173E32">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <header data-component="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a> / <span data-i18n="nav.contact">Contact</span></p>
+        <h1 data-i18n="nav.contact">Contact</h1>
+        <p data-untranslated>Questions about the project, farmer discovery or the pilot? We would like to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div data-untranslated>
+          <div class="notice notice--caution" style="margin-bottom: var(--space-5)">
+            <span data-icon="alert"></span>
+            <div><strong class="notice__title">This form is not connected yet</strong>
+            <p>Messages are not sent or stored in this prototype. Official contact details will be published once confirmed.</p></div>
+          </div>
+
+          <form class="card" id="contact-form" novalidate>
+            <div class="field">
+              <label for="c-name">Your name</label>
+              <input class="input" id="c-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="c-contact">Phone number or email</label>
+              <p class="field__hint" id="c-contact-hint">Only used to reply to your message.</p>
+              <input class="input" id="c-contact" name="contact" aria-describedby="c-contact-hint" required>
+            </div>
+            <div class="field">
+              <label for="c-topic">Topic</label>
+              <select class="select" id="c-topic" name="topic">
+                <option>General question</option>
+                <option>I am a farmer interested in the pilot</option>
+                <option>I am an agricultural specialist</option>
+                <option>Hausa language review</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-message">Message</label>
+              <textarea class="textarea" id="c-message" name="message" required></textarea>
+            </div>
+            <div id="contact-status" aria-live="polite"></div>
+            <button class="btn btn--primary btn--lg" type="submit"><span data-icon="mail"></span>Send message</button>
+          </form>
+        </div>
+
+        <aside class="card aside-card" data-untranslated>
+          <h2 style="font-size: var(--fs-lg);">Need help with a crop problem?</h2>
+          <p class="text-muted">FarmAssist gives preliminary guidance on maize and tomato. For serious or spreading problems, contact your local agricultural extension officer.</p>
+          <a class="btn btn--primary btn--block" href="farmassist.html"><span data-icon="sprout"></span><span data-i18n="cta.getSupport">Get Crop Support</span></a>
+          <hr style="border:0;border-top:1px solid var(--border);margin:var(--space-5) 0">
+          <p class="eyebrow">Project location</p>
+          <p class="mb-0">Kaduna State, Nigeria</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer data-component="site-footer"></footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script>
+    /* Prototype only: validates the form and confirms that nothing was sent. */
+    document.getElementById("contact-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var form = e.target, status = document.getElementById("contact-status"), missing = [];
+      form.querySelectorAll("[required]").forEach(function (el) {
+        var empty = !el.value.trim();
+        el.setAttribute("aria-invalid", String(empty));
+        if (empty) missing.push(el);
+      });
+      var tone = missing.length ? "caution" : "info";
+      var msg = missing.length ? "Please fill in the highlighted fields." : "Thank you. This prototype form is not connected, so your message was not sent.";
+      status.innerHTML = window.TaimakoUI.notice(tone, "<p>" + msg + "</p>", null, { role: "status" });
+      status.style.marginBottom = "var(--space-4)";
+      if (missing.length) missing[0].focus();
+    });
+  </script>
+</body>
+</html>
